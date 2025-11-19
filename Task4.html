@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="Task4.css">
+</head>
+<body onload="initializeGame()">
+    <div class="game-container">
+        <header>
+            <button id="new-game-button" onclick="newGame()">New Game</button>
+            <div class="stats">
+                <span>Steps: <span id="steps-counter">0</span></span>
+                <span>Matches: <span id="matches-counter">0</span></span>
+            </div>
+        </header>
+        <main id="game-board">
+            <!-- Game tiles will be dynamically generated here -->
+        </main>
+    </div>
+    <script src="Task4.js"></script>
+</body>
+</html>

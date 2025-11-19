@@ -1,0 +1,122 @@
+# Memory Game – HTML / CSS / JavaScript
+
+This project is a fully functional **Memory Matching Game** built using **HTML, CSS, and vanilla JavaScript**.  
+It dynamically generates tiles, tracks steps & matches, and displays images stored in an external image folder.
+
+---
+
+## 📁 Project Structure
+
+```
+├── Task4.html      # Main UI structure
+├── Task4.css       # Styling, layout, animations
+├── Task4.js        # Game logic and matching system
+└── images/         # Folder containing all tile images (15 images duplicated to 30 tiles)
+```
+
+---
+
+## 🎮 Game Features
+
+### ✔ Dynamic Board Generation  
+The board is created on page load using JavaScript.
+
+### ✔ 30 Tiles (15 Pairs)  
+- 15 images are loaded from the `images/` folder  
+- They are duplicated and shuffled  
+- Tiles flip on click to reveal the image
+
+### ✔ Match Detection  
+If two revealed tiles match → they stay open and turn green.  
+If not → they flip back after a short delay.
+
+### ✔ Step & Match Counters  
+The UI displays:  
+- **Steps counter**  
+- **Matches counter**
+
+Both update in real time as the user plays.
+
+### ✔ Victory Message  
+When all 15 matches are found, a congratulatory pop‑up message is displayed.
+
+---
+
+## 🚀 How to Run
+
+Open the HTML file directly:
+
+```
+Task4.html
+```
+
+Or with VSCode Live Server:
+
+```
+Right-click → Open with Live Server
+```
+
+Ensure your folder structure looks like:
+
+```
+Project/
+   Task4.html
+   Task4.css
+   Task4.js
+   images/
+       image1.jpg
+       image2.jpg
+       ...
+       image15.jpg
+```
+
+---
+
+## 📄 File Descriptions
+
+### **Task4.html**
+Defines:
+- Game layout  
+- Counters  
+- Grid container for tiles  
+
+### **Task4.css**
+Controls:
+- Flexbox layout  
+- Tile styling  
+- Hover & reveal animations  
+- Match coloring  
+
+### **Task4.js**
+Handles:
+- Shuffling  
+- Tile reveal logic  
+- Match checking  
+- Counter updates  
+- Game completion alert  
+
+---
+
+## ✔ Recommended to Upload to GitHub
+
+You **should** upload:
+- `Task4.html`
+- `Task4.css`
+- `Task4.js`
+- The entire `images/` folder
+- This README file
+
+---
+
+## ❌ Not Necessary to Upload
+
+- IDE configuration folders (e.g., `.vscode/`)
+- Debug files
+- ZIP archives
+
+---
+
+## 👤 Author
+
+Memory Game created as part of a Frontend Web Development assignment.  
+Uploaded for academic use and portfolio purposes.
